@@ -1,0 +1,13 @@
+{
+  "name": "智能选岗",
+  "source": "local",
+  "userModified": true,
+  "examples_zh": [
+    "按我的条件帮我智能选岗"
+  ],
+  "examples_en": [
+    "Recommend positions that match my qualifications"
+  ],
+  "description_zh": "按学历、专业、政治面貌、应届身份和意向地区筛选公务员、事业编及国央企岗位，生成匹配报告。",
+  "description_en": "Filter and recommend public-sector and state-owned-enterprise positions from a candidate's qualifications and preferences."
+}
